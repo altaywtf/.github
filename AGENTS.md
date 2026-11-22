@@ -1,11 +1,12 @@
 # GitHub defaults
 
-Keep shared templates applicable across personal projects. Build instructions,
-licenses, and product-specific constraints belong in their repositories.
+Shared templates for altaywtf repositories. Keep them applicable to every
+personal project.
 
-Validate Renovate configuration with `npx --yes --package renovate -- renovate-config-validator`.
-Run `actionlint` and `zizmor --offline .github/workflows` after workflow edits.
-[uinaf/.github](https://github.com/uinaf/.github#renovate) owns the shared
-Renovate policy; `renovate-config.json` holds personal overrides, and
-repository opt-ins belong in each consumer. Automerge requires enforced
-required checks on the target repository.
+- After a Renovate config edit, run
+  `npx --yes --package renovate -- renovate-config-validator`.
+- After a workflow edit, run `actionlint` and
+  `zizmor --offline .github/workflows`.
+- [uinaf/.github](https://github.com/uinaf/.github#renovate) owns the shared
+  Renovate policy; `renovate-config.json` holds personal overrides.
+- Automerge requires enforced required checks on the target repository.
