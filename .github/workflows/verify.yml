@@ -21,4 +21,4 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: uinaf/.github/.github/actions/scan@615b98ab3e72d622ccd3eca691977c95b98f6e13 # v4.0.0
+      - uses: uinaf/.github/.github/actions/scan@4869bfbde9711108105b6c4f26551d5860b0858e # v4.0.1
