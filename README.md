@@ -1,10 +1,11 @@
 # GitHub defaults
 
-Shared issue forms, pull request template, and security policy for altaywtf repositories.
+[Issue forms](.github/ISSUE_TEMPLATE/), [pull request template](PULL_REQUEST_TEMPLATE.md)
+and [security policy](SECURITY.md) for altaywtf repositories.
 
 ## Dependency updates
 
-Repositories opt in with `renovate.json`:
+To enable Renovate, add this `renovate.json` to the repository root:
 
 ```json
 {
@@ -12,7 +13,5 @@ Repositories opt in with `renovate.json`:
 }
 ```
 
-The [personal preset](renovate-config.json) extends
-[uinaf's policy](https://github.com/uinaf/.github#renovate) and holds personal
-overrides. A repository gets updates only after it adds `renovate.json`: the
-Renovate app opens no onboarding pull requests. Forks are skipped.
+The [preset](renovate-config.json) inherits [uinaf’s policy](https://github.com/uinaf/.github#renovate).
+Renovate skips forks and doesn’t open onboarding pull requests.
