@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "grants": [{
+    "repo": "altaywtf/broski",
+    "repositoryId": 1513972508,
+    "track": "stable",
+    "workflow": "release.yml",
+    "event": "push",
+    "signer": "altaywtf/broski/.github/workflows/release.yml",
+    "operation": "publish",
+    "package": "",
+    "destination": "",
+    "target": "",
+    "targetId": 0,
+    "path": "",
+    "firstRelease": true
+  }]
+}
