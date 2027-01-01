@@ -13,5 +13,18 @@
     "target": "",
     "targetId": 0,
     "path": ""
+  }, {
+    "repo": "altaywtf/broski",
+    "repositoryId": 1513972508,
+    "track": "stable",
+    "workflow": "release.yml",
+    "event": "push",
+    "signer": "altaywtf/broski/.github/workflows/release.yml",
+    "operation": "formula",
+    "package": "",
+    "destination": "tap",
+    "target": "altaywtf/homebrew-tap",
+    "targetId": 1519136897,
+    "path": "Formula/broski.rb"
   }]
 }
